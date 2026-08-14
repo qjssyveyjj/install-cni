@@ -1,1 +1,1 @@
-FROM docker.io/istio/install-cni:1.26.3-distroless
+FROM registry.istio.io/release/install-cni:1.30.3
